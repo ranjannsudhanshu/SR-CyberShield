@@ -20,12 +20,6 @@ from auth import (
 from url_analyzer import analyze_url
 
 
-# Keep the page configuration before other Streamlit UI commands.
-st.set_page_config(
-    page_title="SR CyberShield",
-    page_icon="🛡️",
-    layout="wide",
-)
 
 # Use paths relative to this app file so the databases remain in the project folder.
 
@@ -191,7 +185,6 @@ if "last_result" in st.session_state:
 
 st.divider()
 st.subheader("Recent Scan History")
-st.error("TEST: Updated CyberShield AI")
 
 
 history = get_history(
