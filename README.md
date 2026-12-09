@@ -1,74 +1,99 @@
 # 🛡️ SR CyberShield
 
-**Malicious URL Risk Detector | Cybersecurity Project**
+**Malicious URL Risk Detector | SR CyberLabs**
 
-SR CyberShield is a Python-based cybersecurity application designed to analyze URLs and help users identify potentially suspicious or malicious links.
+SR CyberShield is a Python and Streamlit cybersecurity learning project that analyzes URL characteristics and highlights indicators that may be associated with suspicious links.
 
-## ✨ Features
+> **Important:** This is a preliminary awareness tool, not a guarantee that a URL is safe or malicious. Do not use its result as the only basis for a security decision.
 
-- **URL Risk Analysis** — analyzes URL characteristics to identify potential security risks.
-- **Risk Indicators** — provides information to help users understand suspicious URL patterns.
-- **User Authentication** — login system for accessing the application.
-- **Scan History** — stores scan records locally for later review.
-- **Privacy Awareness** — helps users assess a URL without automatically opening the submitted website.
+## Preview
 
-## 🛠️ Technologies Used
+![SR CyberShield application screenshot](./Screenshot%202026-10-24%20011828.png)
+
+## Features
+
+- **URL risk analysis** — inspects URL characteristics and patterns.
+- **Risk indicators** — explains signals that may deserve closer review.
+- **User authentication** — provides an account-based application interface.
+- **Scan history** — keeps scan records locally for later review.
+- **Safer inspection workflow** — does not automatically open the submitted URL.
+
+## Technology
 
 - Python
 - Streamlit
 - SQLite
-- Regular Expressions
-- URL Analysis
+- Regular expressions and URL parsing
 
-## 🚀 Installation and Setup
+## Project structure
 
-### 1. Clone the repository
+```text
+SR-CyberShield/
+├── app.py
+├── auth.py
+├── url_analyzer.py
+├── requirements.txt
+├── .gitignore
+├── SECURITY.md
+└── README.md
+```
+
+## Run locally
+
+### 1. Clone
 
 ```bash
 git clone https://github.com/ranjannsudhanshu/SR-CyberShield.git
 cd SR-CyberShield
 ```
 
-### 2. Create a virtual environment
+### 2. Create and activate a virtual environment
 
-```bash
-python -m venv .venv
-```
-
-### 3. Activate the environment
-
-**Windows:**
+**Windows Command Prompt:**
 
 ```cmd
+python -m venv .venv
 .venv\Scripts\activate
 ```
 
-### 4. Install dependencies
+**macOS / Linux:**
 
 ```bash
-pip install -r requirements.txt
+python3 -m venv .venv
+source .venv/bin/activate
 ```
 
-### 5. Run the application
+### 3. Install and run
 
 ```bash
+python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 🔒 Security and Privacy
+## Security and privacy notes
 
-This tool is intended for cybersecurity awareness and preliminary URL risk analysis. Its results do not guarantee that a URL is safe or malicious.
+- Treat every result as an indicator, not a verdict.
+- Do not enter passwords, private tokens, or other secrets into URL fields.
+- Review local database and authentication configuration before deploying.
+- Never commit environment files, credentials, or real user data.
+- This project is for education and awareness, not a replacement for professional threat intelligence or security review.
 
-Do not enter real passwords, private tokens, or other sensitive information into untrusted websites.
+## Quality checks
 
-## 👨‍💻 Author
+GitHub Actions runs a Python syntax check on pushes and pull requests. Dependabot is configured to check Python dependencies weekly.
 
-**Sudhanshu Ranjan**  
-Cybersecurity Project | SR CyberLabs
+## Roadmap
 
-- GitHub: https://github.com/ranjannsudhanshu
-- Project Repository: https://github.com/ranjannsudhanshu/SR-CyberShield
+- Add automated unit tests for URL parsing and risk indicators.
+- Expand documented test cases for benign and suspicious URL patterns.
+- Improve exportable scan reports and user-facing explanations.
+
+## Author
+
+**Sudhanshu Ranjan** · **SR CyberLabs**
+
+- GitHub: [@ranjannsudhanshu](https://github.com/ranjannsudhanshu)
+- Repository: [SR-CyberShield](https://github.com/ranjannsudhanshu/SR-CyberShield)
 
 ---
-
 *Built for learning, cybersecurity awareness, and portfolio development.*
