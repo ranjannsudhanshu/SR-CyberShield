@@ -1,3 +1,5 @@
+[![CI](https://github.com/ranjannsudhanshu/SR-CyberShield/actions/workflows/ci.yml/badge.svg)](https://github.com/ranjannsudhanshu/SR-CyberShield/actions/workflows/ci.yml)
+
 # 🛡️ SR CyberShield
 
 **Malicious URL Risk Detector | SR CyberLabs**
