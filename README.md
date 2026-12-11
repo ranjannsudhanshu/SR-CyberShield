@@ -1,8 +1,3 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/SR%20CYBERLABS-CYBER%20SECURITY-0f172a?style=for-the-badge&logo=shield&logoColor=22d3ee" alt="SR CyberLabs — Cybersecurity" />
-</p>
-<p align="center"><strong>Malicious URL Analysis · Risk Indicators · Security Awareness</strong></p>
-
 [![CI](https://github.com/ranjannsudhanshu/SR-CyberShield/actions/workflows/ci.yml/badge.svg)](https://github.com/ranjannsudhanshu/SR-CyberShield/actions/workflows/ci.yml)
 
 # 🛡️ SR CyberShield
@@ -45,7 +40,7 @@ SR-CyberShield/
 └── README.md
 ```
 
-## Local Application URL\n\nAfter launching Streamlit, open **http://localhost:8501** in your browser. This address works only on the computer running the application.\n\n## Run locally
+## Run locally
 
 ### 1. Clone
 
